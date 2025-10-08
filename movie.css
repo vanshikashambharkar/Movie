@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    padding: 15px;
+    background: linear-gradient(to top left, black, rgb(36, 24, 24), rgb(58, 33, 33), rgb(94, 27, 27), rgb(121, 13, 13));
+}
+
+.movie {
+    width: 100%;
+    height: 33%;
+    /* padding: 5px; */
+    /* border: 1px solid black; */
+}
+
+.poster {
+    background-image: url(Assests/wallpaper.jpg);
+    background-size: cover;
+    border: none;
+    border-radius: 20px;
+}
+
+.discription {
+    overflow: auto;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.342);
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+.title {
+    display: flex;
+    flex-direction: row;
+}
+
+button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: black;
+    border-bottom: 1px solid gray;
+    border-right: 1px solid gray;
+    color: white;
+    margin-left: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.rec {
+    display: flex;
+    padding: 15px;
+    gap: 10px;
+}
+
+.box {
+    height: 23vh;
+    width: 34%;
+    /* border: 1px solid black; */
+    border-radius: 20px;
+    background-color: red;
+
+}
+
+.box1 {
+    background-image: url(Assests/rec2.jpg);
+    background-size: cover;
+    background-position: center;
+    /* border: none; */
+}
+
+.box2 {
+    background-image: url(Assests/rec3.jpg);
+    background-size: cover;
+    background-position: center;
+    /* border: none; */
+
+}
+
+.box3 {
+    background-image: url(Assests/rec5.jpg);
+    background-size: cover;
+    background-position: center;
+    /* border: none; */
+}
+
+h3,
+h4,
+p,
+li {
+    color: lightgrey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
